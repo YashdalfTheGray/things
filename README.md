@@ -27,3 +27,9 @@ This is a replication of the Factorio {Green|Red|Blue} circuits but in real life
 ## Deck box
 
 This is a project that I used OpenSCAD for and had some reasonable success. The SCAD file is included in the repo but so is the .3mf so that it is ready to print. This deck box is meant to hold one whole double sleeved MTG commander deck or like 10 or so standard top loaders with a lot of wasted space. Or, just 100 MTG sized double sleeved cards.
+
+## FrameworkCarrier
+
+The start of a carrier for Framework laptop expansion cards. The case is held closed with 5 x 3 mm disc magnets pressed into ribbed bores, so before printing the whole thing, `MagnetFit.stl` is a small test coupon for dialing in that press fit.
+
+The coupon has three rows of bores, with effective diameters going from 5.00 mm on the right to 4.80 mm on the left, all 3.10 mm deep. Print it with the same filament, layer height, and wall count that you'd use for the case, then start pressing magnets in on the right and work left. Stop when the plastic whitens or cracks. The fit varies with your printer and the actual magnets you're using.
