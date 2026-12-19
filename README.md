@@ -30,6 +30,6 @@ This is a project that I used OpenSCAD for and had some reasonable success. The 
 
 ## FrameworkCarrier
 
-The start of a carrier for Framework laptop expansion cards. The case is held closed with 5 x 3 mm disc magnets pressed into ribbed bores, so before printing the whole thing, `MagnetFit.stl` is a small test coupon for dialing in that press fit.
+A carrier for Framework laptop expansion cards. It holds six regular expansion cards plus an Ethernet card in a 146 x 100 x 17 mm case, and the base and lid are held closed by 16 5 x 3 mm disc magnets that press-fit into the bores, no glue needed.
 
-The coupon has three rows of bores, with effective diameters going from 5.00 mm on the right to 4.80 mm on the left, all 3.10 mm deep. Print it with the same filament, layer height, and wall count that you'd use for the case, then start pressing magnets in on the right and work left. Stop when the plastic whitens or cracks. The fit varies with your printer and the actual magnets you're using.
+Print `Base.stl` and `Lid.stl` with the exterior faces on the bed. The magnet bores are sized pretty tightly and the fit varies with your printer and the actual magnets you're using, so print `MagnetFit.stl` first. It's a small test coupon with three rows of bores, with effective diameters going from 5.00 mm on the right to 4.80 mm on the left, all 3.10 mm deep. Print it with the same filament, layer height, and wall count that you'd use for the case, then start pressing magnets in on the right and work left. Stop when the plastic whitens or cracks.
